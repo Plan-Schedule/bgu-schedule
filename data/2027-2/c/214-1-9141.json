@@ -1,0 +1,22 @@
+{
+ "id": "214-1-9141",
+ "name": "חדו\"א ג1",
+ "credits": 5,
+ "hours": 6,
+ "groups": [
+  {
+   "n": 8,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [
+    {
+     "n": 88,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    }
+   ]
+  }
+ ]
+}

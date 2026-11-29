@@ -7,19 +7,19 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר ל. רון",
    "meetings": [],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ג. בן איון",
      "meetings": []
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ג. בן איון",
      "meetings": []
     }
    ]

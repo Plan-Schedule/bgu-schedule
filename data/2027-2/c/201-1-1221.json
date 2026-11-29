@@ -7,19 +7,19 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "פרופ' י. הרטמן",
    "meetings": [],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. וויצמן",
      "meetings": []
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. וויצמן",
      "meetings": []
     }
    ]

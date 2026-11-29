@@ -1,0 +1,107 @@
+{
+ "id": "214-1-9621",
+ "name": "חדו\"א להנדסת תעשיה וניהול 2",
+ "credits": 4,
+ "hours": 5,
+ "groups": [
+  {
+   "n": 1,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [
+    {
+     "n": 11,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 12,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 13,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "חד מחלקתי",
+     "major": "תבנית א'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "חד מחלקתי",
+     "major": "תבנית ב'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "track": "חד מחלקתי"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "לא לתואר"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [
+    {
+     "n": 21,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 22,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 23,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "major": "תבנית ב'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "major": "תבנית א'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "לא לתואר"
+    }
+   ]
+  }
+ ]
+}

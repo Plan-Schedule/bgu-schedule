@@ -1,0 +1,112 @@
+{
+ "id": "214-1-9661",
+ "name": "מתמטיקה דיסקרטית להנדסת תעשייה וניהול",
+ "credits": 4.5,
+ "hours": 5,
+ "groups": [
+  {
+   "n": 1,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [
+    {
+     "n": 11,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 12,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 13,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "חד מחלקתי",
+     "major": "תבנית ב'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "track": "חד מחלקתי"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "ניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "חד מחלקתי"
+    },
+    {
+     "dept": "ניהול",
+     "degree": "תואר ראשון",
+     "year": 2,
+     "track": "חד מחלקתי"
+    },
+    {
+     "dept": "ניהול",
+     "degree": "תואר ראשון"
+    },
+    {
+     "dept": "לימודי חוץ 2",
+     "degree": "לא לתואר"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [
+    {
+     "n": 21,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 22,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 23,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "חד מחלקתי",
+     "major": "תבנית ב'"
+    },
+    {
+     "dept": "הנדסת תעשיה וניהול",
+     "degree": "תואר ראשון",
+     "track": "חד מחלקתי"
+    }
+   ]
+  }
+ ]
+}
