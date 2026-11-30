@@ -8,19 +8,46 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "ד\"ר א. צור",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "12:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": "גב' י. פרסקי",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 5,
+       "start": "10:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": "גב' י. פרסקי",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 5,
+       "start": "11:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

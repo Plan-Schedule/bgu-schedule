@@ -7,12 +7,12 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "גב' א. פסטר",
    "meetings": [
     {
-     "day": 1,
-     "start": "11:00",
-     "end": "14:00",
+     "day": 3,
+     "start": "17:00",
+     "end": "20:00",
      "place": "",
      "mode": "בכיתה החל משבוע 1 כל שבוע",
      "hybrid": false

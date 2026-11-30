@@ -30,8 +30,17 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ח. גרומן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "17:00",
+       "end": "20:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }
