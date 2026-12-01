@@ -80,7 +80,16 @@
      "n": 31,
      "type": "תרגיל",
      "lecturer": "מר ר. וידבסקי",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "17:00",
+       "end": "18:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [

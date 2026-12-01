@@ -8,7 +8,16 @@
    "n": 3,
    "type": "שעור",
    "lecturer": "ד\"ר א. סויסה",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 4,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]

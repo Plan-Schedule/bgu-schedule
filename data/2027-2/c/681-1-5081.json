@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": "גב' ל. מאיר",
+   "lecturer": "גב' ב. זגורי",
    "meetings": [],
    "subs": [],
    "pop": [
@@ -48,7 +48,16 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "גב' ל. מאיר",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 4,
+     "start": "17:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [],
    "pop": [
     {
