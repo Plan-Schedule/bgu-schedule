@@ -23,19 +23,46 @@
      "n": 11,
      "type": "תרגיל",
      "lecturer": "מר ע. מוכתר",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "12:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": "מר ד. בראל",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "13:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
      "lecturer": "מר ע. מוכתר",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }

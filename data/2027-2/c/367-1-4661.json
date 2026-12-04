@@ -40,9 +40,9 @@
      "lecturer": "מר י. נח",
      "meetings": [
       {
-       "day": 2,
-       "start": "15:00",
-       "end": "16:00",
+       "day": 3,
+       "start": "12:00",
+       "end": "13:00",
        "place": "",
        "mode": "היברידי החל משבוע 1 כל שבוע",
        "hybrid": true
