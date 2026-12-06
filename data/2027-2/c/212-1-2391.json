@@ -28,6 +28,12 @@
      "lecturer": null,
      "meetings": []
     }
+   ],
+   "pop": [
+    {
+     "dept": "מדעי המחשב",
+     "degree": "תואר ראשון"
+    }
    ]
   },
   {
@@ -53,6 +59,12 @@
      "type": "תרגיל",
      "lecturer": null,
      "meetings": []
+    }
+   ],
+   "pop": [
+    {
+     "dept": "מדעי המחשב",
+     "degree": "תואר ראשון"
     }
    ]
   }

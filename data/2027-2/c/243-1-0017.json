@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "ד\"ר מ. בן שחר",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "11:30",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -21,7 +30,16 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "ד\"ר ד. בן משה",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "13:00",
+     "end": "14:30",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
