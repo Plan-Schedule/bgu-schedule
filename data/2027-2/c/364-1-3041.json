@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": "מר ע. מוכתר",
+     "lecturer": "גב' ש. עטר",
      "meetings": [
       {
        "day": 4,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": "גב' ח. יוגב",
+     "lecturer": "מר ע. מוכתר",
      "meetings": [
       {
        "day": 2,
@@ -88,7 +88,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": "גב' ש. עטר",
+     "lecturer": "גב' ח. יוגב",
      "meetings": [
       {
        "day": 3,

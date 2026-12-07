@@ -10,7 +10,7 @@
    "lecturer": "ד\"ר ע. בן אסולי",
    "meetings": [
     {
-     "day": 2,
+     "day": 4,
      "start": "16:00",
      "end": "17:00",
      "place": "",
@@ -33,9 +33,9 @@
      "lecturer": "גב' ז. לוי",
      "meetings": [
       {
-       "day": 5,
-       "start": "13:00",
-       "end": "14:00",
+       "day": 4,
+       "start": "17:00",
+       "end": "18:00",
        "place": "",
        "mode": "היברידי החל משבוע 1 כל שבוע",
        "hybrid": true

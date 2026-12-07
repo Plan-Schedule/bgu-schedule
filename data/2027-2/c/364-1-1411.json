@@ -25,9 +25,9 @@
      "lecturer": "מר ע. מוכתר",
      "meetings": [
       {
-       "day": 4,
-       "start": "12:00",
-       "end": "13:00",
+       "day": 3,
+       "start": "10:00",
+       "end": "11:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false

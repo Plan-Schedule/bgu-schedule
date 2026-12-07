@@ -23,7 +23,16 @@
      "n": 11,
      "type": "תרגיל",
      "lecturer": "מר א. קרצ'מר",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }
