@@ -25,9 +25,9 @@
      "lecturer": "מר י. גת",
      "meetings": [
       {
-       "day": 2,
-       "start": "15:00",
-       "end": "16:00",
+       "day": 3,
+       "start": "11:00",
+       "end": "12:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -40,9 +40,9 @@
      "lecturer": "מר י. גת",
      "meetings": [
       {
-       "day": 2,
-       "start": "16:00",
-       "end": "17:00",
+       "day": 3,
+       "start": "12:00",
+       "end": "13:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
