@@ -21,12 +21,6 @@
      "type": "תרגיל",
      "lecturer": null,
      "meetings": []
-    },
-    {
-     "n": 13,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
     }
    ],
    "pop": [
@@ -76,6 +70,12 @@
     },
     {
      "n": 32,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": []
+    },
+    {
+     "n": 33,
      "type": "תרגיל",
      "lecturer": null,
      "meetings": []
