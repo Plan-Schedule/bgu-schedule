@@ -23,7 +23,16 @@
      "n": 11,
      "type": "תרגיל",
      "lecturer": "מר א. משורר",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
@@ -61,7 +70,16 @@
      "n": 21,
      "type": "תרגיל",
      "lecturer": "מר א. משורר",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 22,
