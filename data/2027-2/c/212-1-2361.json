@@ -7,8 +7,25 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "ד\"ר ס. גבריאליאן",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "14:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
@@ -53,8 +70,25 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "ד\"ר צ. שם-טוב",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "12:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "12:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,

@@ -8,31 +8,84 @@
    "n": 1,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -50,10 +103,6 @@
     {
      "dept": "הנדסת מכונות",
      "degree": "לא לתואר"
-    },
-    {
-     "dept": "סטטיסטיקה וניתוח נתונים",
-     "degree": "תואר ראשון"
     }
    ]
   },
@@ -61,19 +110,69 @@
    "n": 2,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "type": "תרגיל",
+     "lecturer": null,
+     "meetings": [
+      {
+       "day": 3,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -102,25 +201,69 @@
    "n": 3,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 31,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 32,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 33,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -155,62 +298,13 @@
      "year": 1,
      "track": "משולב לתואר כפול",
      "major": "מדעי כדור הארץ והסביבה והנדסת בניין"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
-   "subs": [
-    {
-     "n": 41,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
     },
     {
-     "n": 42,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
-    },
-    {
-     "n": 43,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
-    }
-   ],
-   "pop": [
-    {
-     "dept": "הנדסה כימית",
-     "degree": "תואר ראשון",
-     "year": 1,
-     "track": "משולב לתואר כפול",
-     "major": "כימיה וננוטכנולוגיה, הנדסה כימית"
-    },
-    {
-     "dept": "הנדסה כימית",
-     "degree": "תואר ראשון",
-     "year": 1
-    },
-    {
-     "dept": "הנדסה כימית",
+     "dept": "הנדסת חומרים",
      "degree": "תואר ראשון"
     },
     {
-     "dept": "הנדסת מכונות",
-     "degree": "תואר ראשון",
-     "year": 1
-    },
-    {
-     "dept": "הנדסת מכונות",
-     "degree": "תואר ראשון"
-    },
-    {
-     "dept": "מדעי כדור הארץ והסביבה",
+     "dept": "סטטיסטיקה וניתוח נתונים",
      "degree": "תואר ראשון"
     }
    ]

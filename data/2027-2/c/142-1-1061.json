@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. לוי",
      "meetings": [
       {
        "day": 1,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. לוי",
      "meetings": [
       {
        "day": 1,
@@ -98,7 +98,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר נ. סיטבון",
      "meetings": [
       {
        "day": 1,
@@ -113,7 +113,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר נ. סיטבון",
      "meetings": [
       {
        "day": 1,
@@ -174,7 +174,7 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ע. ויזר",
      "meetings": [
       {
        "day": 1,
@@ -189,7 +189,7 @@
     {
      "n": 32,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ע. ויזר",
      "meetings": [
       {
        "day": 1,

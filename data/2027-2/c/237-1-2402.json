@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "מר ד. זלוטניקוב",
    "meetings": [],
    "subs": [
     {
@@ -25,7 +25,7 @@
     {
      "n": 13,
      "type": "מעבדה",
-     "lecturer": "מר ד. זלוטניקוב",
+     "lecturer": null,
      "meetings": []
     }
    ]

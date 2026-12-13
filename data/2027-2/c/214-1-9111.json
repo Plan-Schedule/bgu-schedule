@@ -8,25 +8,79 @@
    "n": 1,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "15:00",
+     "end": "18:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת מערכות מידע",
+     "degree": "תואר ראשון"
+    },
+    {
+     "dept": "הנדסת נתונים",
+     "degree": "תואר ראשון"
     }
    ]
   },
@@ -34,19 +88,59 @@
    "n": 2,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "12:00",
+     "end": "15:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 5,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "13:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת נתונים"
     }
    ]
   },
@@ -54,13 +148,47 @@
    "n": 3,
    "type": "שעור",
    "lecturer": null,
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "16:00",
+     "end": "19:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 6,
+     "start": "12:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "מקוון",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 31,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 6,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "מקוון",
+       "hybrid": true
+      }
+     ]
+    }
+   ],
+   "pop": [
+    {
+     "dept": "הנדסת מערכות מידע",
+     "degree": "תואר ראשון",
+     "track": "חד מחלקתי",
+     "major": "מסלול מותאם"
     }
    ]
   }

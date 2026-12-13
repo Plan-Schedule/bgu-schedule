@@ -23,13 +23,31 @@
      "n": 11,
      "type": "תרגיל",
      "lecturer": "גב ' ר. האס",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 2 אחת לשבועיים",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": "גב ' ר. האס",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 2 אחת לשבועיים",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -80,13 +98,31 @@
      "n": 21,
      "type": "תרגיל",
      "lecturer": "גב' מ. יאירוב",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 2 אחת לשבועיים",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
      "lecturer": "גב' מ. יאירוב",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 2 אחת לשבועיים",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [

@@ -22,14 +22,32 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ע. דוניו",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ע. דוניו",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -46,6 +64,12 @@
      "year": 2,
      "track": "חד מחלקתי",
      "major": "חשבונאות"
+    },
+    {
+     "dept": "כלכלה",
+     "degree": "תואר ראשון",
+     "year": 2,
+     "track": "דו מחלקתי"
     }
    ]
   },
@@ -67,14 +91,32 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' א. סלע",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "13:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' א. סלע",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [

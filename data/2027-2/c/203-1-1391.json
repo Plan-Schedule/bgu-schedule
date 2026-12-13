@@ -55,9 +55,9 @@
      "lecturer": null,
      "meetings": [
       {
-       "day": 5,
-       "start": "10:00",
-       "end": "11:00",
+       "day": 3,
+       "start": "13:00",
+       "end": "14:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false

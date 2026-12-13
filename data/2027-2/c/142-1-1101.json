@@ -22,14 +22,17 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
-    },
-    {
-     "n": 12,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ת. וינטר",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }
