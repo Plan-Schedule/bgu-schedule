@@ -38,7 +38,16 @@
      "n": 12,
      "type": "תרגיל",
      "lecturer": "גב' י. שניידמן",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [
@@ -85,7 +94,16 @@
      "n": 22,
      "type": "תרגיל",
      "lecturer": "גב' י. שניידמן",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [

@@ -108,14 +108,32 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ת. רודיק",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ת. רודיק",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "20:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 23,

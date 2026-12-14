@@ -7,8 +7,17 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "פרופ' א. סייג",
+   "meetings": [
+    {
+     "day": 1,
+     "start": "10:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
@@ -83,8 +92,17 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "פרופ' א. סייג",
+   "meetings": [
+    {
+     "day": 1,
+     "start": "14:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,

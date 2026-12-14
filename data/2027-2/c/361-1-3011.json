@@ -52,8 +52,17 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר י. מסינג",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 14,
@@ -145,14 +154,32 @@
     {
      "n": 23,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר י. מסינג",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 24,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [

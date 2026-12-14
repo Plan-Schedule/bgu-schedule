@@ -25,7 +25,7 @@
      "lecturer": null,
      "meetings": [
       {
-       "day": 2,
+       "day": 3,
        "start": "17:00",
        "end": "18:00",
        "place": "",
@@ -40,9 +40,9 @@
      "lecturer": null,
      "meetings": [
       {
-       "day": 1,
-       "start": "17:00",
-       "end": "18:00",
+       "day": 3,
+       "start": "18:00",
+       "end": "19:00",
        "place": "",
        "mode": "היברידי החל משבוע 1 כל שבוע",
        "hybrid": true

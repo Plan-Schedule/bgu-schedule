@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": "מר א. קון",
+     "lecturer": "גב' ק. אור זך",
      "meetings": [
       {
        "day": 2,
@@ -37,12 +37,12 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": "מר א. קון",
+     "lecturer": "גב' ק. אור זך",
      "meetings": [
       {
-       "day": 2,
-       "start": "16:00",
-       "end": "18:00",
+       "day": 4,
+       "start": "14:00",
+       "end": "16:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -88,7 +88,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": "גב' ק. אור זך",
+     "lecturer": "מר א. קון",
      "meetings": [
       {
        "day": 4,
@@ -103,7 +103,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": "גב' ק. אור זך",
+     "lecturer": "מר א. קון",
      "meetings": [
       {
        "day": 4,

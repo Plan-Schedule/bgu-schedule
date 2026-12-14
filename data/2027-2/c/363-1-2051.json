@@ -26,8 +26,8 @@
      "meetings": [
       {
        "day": 5,
-       "start": "11:00",
-       "end": "12:00",
+       "start": "10:00",
+       "end": "11:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -41,8 +41,8 @@
      "meetings": [
       {
        "day": 5,
-       "start": "12:00",
-       "end": "13:00",
+       "start": "11:00",
+       "end": "12:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -56,8 +56,8 @@
      "meetings": [
       {
        "day": 5,
-       "start": "13:00",
-       "end": "14:00",
+       "start": "12:00",
+       "end": "13:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
