@@ -7,8 +7,17 @@
   {
    "n": 1,
    "type": "מעבדה",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "ד\"ר פ. סטרזניקוב",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "09:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -81,8 +90,17 @@
   {
    "n": 2,
    "type": "מעבדה",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "ד\"ר פ. סטרזניקוב",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "13:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -149,6 +167,29 @@
      "degree": "תואר ראשון",
      "year": 4,
      "major": "מעגלים, מערכות וניהול אנרגיה והנדסת מחשבים ג"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "מעבדה",
+   "lecturer": null,
+   "meetings": [
+    {
+     "day": 4,
+     "start": "13:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת חשמל ומחשבים",
+     "degree": "תואר ראשון",
+     "year": 4
     }
    ]
   }

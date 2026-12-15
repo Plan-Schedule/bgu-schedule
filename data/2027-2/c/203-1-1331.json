@@ -25,9 +25,9 @@
      "lecturer": null,
      "meetings": [
       {
-       "day": 1,
-       "start": "15:00",
-       "end": "17:00",
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -40,9 +40,9 @@
      "lecturer": null,
      "meetings": [
       {
-       "day": 1,
-       "start": "15:00",
-       "end": "17:00",
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -101,8 +101,8 @@
      "meetings": [
       {
        "day": 5,
-       "start": "15:00",
-       "end": "17:00",
+       "start": "16:00",
+       "end": "18:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -116,8 +116,8 @@
      "meetings": [
       {
        "day": 5,
-       "start": "13:00",
-       "end": "15:00",
+       "start": "16:00",
+       "end": "18:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
@@ -131,8 +131,8 @@
      "meetings": [
       {
        "day": 4,
-       "start": "16:00",
-       "end": "18:00",
+       "start": "15:00",
+       "end": "17:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false
