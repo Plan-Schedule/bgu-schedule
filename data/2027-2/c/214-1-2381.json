@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר ל. ספיר",
    "meetings": [
     {
      "day": 3,
@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. חייטין",
      "meetings": [
       {
        "day": 2,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. חייטין",
      "meetings": [
       {
        "day": 2,
@@ -52,7 +52,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. חייטין",
      "meetings": [
       {
        "day": 2,

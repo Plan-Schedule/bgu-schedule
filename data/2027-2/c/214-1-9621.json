@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. גולקו",
    "meetings": [
     {
      "day": 2,
@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. לוזון",
      "meetings": [
       {
        "day": 4,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. לוזון",
      "meetings": [
       {
        "day": 4,
@@ -52,7 +52,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 3,
@@ -87,7 +87,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר מ. פורת",
    "meetings": [
     {
      "day": 2,
@@ -102,7 +102,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 4,
@@ -117,22 +117,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": [
-      {
-       "day": 2,
-       "start": "09:00",
-       "end": "11:00",
-       "place": "",
-       "mode": "היברידי החל משבוע 1 כל שבוע",
-       "hybrid": true
-      }
-     ]
-    },
-    {
-     "n": 23,
-     "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 2,

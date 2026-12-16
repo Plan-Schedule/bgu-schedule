@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר א. לרמן",
    "meetings": [
     {
      "day": 2,
@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ל. מילר",
      "meetings": [
       {
        "day": 5,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ל. מילר",
      "meetings": [
       {
        "day": 5,

@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. גולקו",
    "meetings": [
     {
      "day": 1,
@@ -30,7 +30,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. לוזון",
      "meetings": [
       {
        "day": 4,
@@ -45,7 +45,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 4,
@@ -80,7 +80,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. איידלשטין",
    "meetings": [
     {
      "day": 1,
@@ -103,7 +103,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. לוזון",
      "meetings": [
       {
        "day": 2,
@@ -118,7 +118,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 2,
@@ -133,7 +133,7 @@
     {
      "n": 23,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 2,
@@ -165,7 +165,7 @@
   {
    "n": 3,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. איידלשטין",
    "meetings": [
     {
      "day": 3,
@@ -188,7 +188,7 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 4,
@@ -203,7 +203,7 @@
     {
      "n": 32,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. לוזון",
      "meetings": []
     }
    ],

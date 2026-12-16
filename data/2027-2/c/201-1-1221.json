@@ -8,19 +8,54 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' י. הרטמן",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 3,
+     "start": "12:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": "מר א. וויצמן",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": "מר א. וויצמן",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "16:00",
+       "end": "18:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

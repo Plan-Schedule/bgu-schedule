@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר י. מייזל",
    "meetings": [
     {
      "day": 2,
@@ -30,7 +30,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' י. שרמקוב",
      "meetings": [
       {
        "day": 2,
@@ -45,12 +45,12 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. גוריון",
      "meetings": [
       {
-       "day": 5,
-       "start": "12:00",
-       "end": "14:00",
+       "day": 2,
+       "start": "08:00",
+       "end": "10:00",
        "place": "",
        "mode": "היברידי החל משבוע 1 כל שבוע",
        "hybrid": true
@@ -60,7 +60,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ע. שמרת",
      "meetings": [
       {
        "day": 5,
@@ -76,6 +76,16 @@
    "pop": [
     {
      "dept": "הנדסת מערכות מידע",
+     "degree": "תואר ראשון",
+     "year": 1
+    },
+    {
+     "dept": "הנדסת נתונים",
+     "degree": "תואר ראשון",
+     "year": 1
+    },
+    {
+     "dept": "הנדסת מערכות מידע",
      "degree": "תואר ראשון"
     },
     {
@@ -87,7 +97,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר מ. זיו-אב",
    "meetings": [
     {
      "day": 2,
@@ -110,7 +120,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ע. שמרת",
      "meetings": [
       {
        "day": 5,
@@ -125,7 +135,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' י. שרמקוב",
      "meetings": [
       {
        "day": 5,
@@ -140,14 +150,16 @@
    ],
    "pop": [
     {
-     "dept": "הנדסת נתונים"
+     "dept": "הנדסת נתונים",
+     "degree": "תואר ראשון",
+     "year": 1
     }
    ]
   },
   {
    "n": 3,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר י. מייזל",
    "meetings": [
     {
      "day": 3,
@@ -170,7 +182,7 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' י. שרמקוב",
      "meetings": [
       {
        "day": 6,

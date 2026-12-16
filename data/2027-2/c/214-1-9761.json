@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. מאיר",
    "meetings": [
     {
      "day": 5,
@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 4,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. קרבץ",
      "meetings": [
       {
        "day": 5,
@@ -52,33 +52,16 @@
    ],
    "pop": [
     {
-     "dept": "הנדסת מערכות מידע",
-     "degree": "תואר ראשון",
-     "year": 1
-    },
-    {
-     "dept": "הנדסת מערכות מידע",
-     "degree": "תואר ראשון"
-    },
-    {
-     "dept": "הנדסת מערכות מידע",
-     "degree": "לא לתואר"
-    },
-    {
      "dept": "הנדסת נתונים",
      "degree": "תואר ראשון",
      "year": 1
-    },
-    {
-     "dept": "הנדסת נתונים",
-     "degree": "תואר ראשון"
     }
    ]
   },
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר מ. זיו-אב",
    "meetings": [
     {
      "day": 4,
@@ -93,7 +76,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. קרבץ",
      "meetings": [
       {
        "day": 5,
@@ -108,7 +91,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. קרבץ",
      "meetings": [
       {
        "day": 2,
@@ -134,13 +117,18 @@
     {
      "dept": "הנדסת מערכות מידע",
      "degree": "תואר ראשון"
+    },
+    {
+     "dept": "הנדסת מערכות מידע",
+     "degree": "תואר ראשון",
+     "year": 1
     }
    ]
   },
   {
    "n": 3,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר א. לרמן",
    "meetings": [
     {
      "day": 3,
@@ -155,7 +143,7 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 2,
@@ -170,7 +158,7 @@
     {
      "n": 32,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 4,
@@ -185,7 +173,7 @@
     {
      "n": 33,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 2,

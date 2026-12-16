@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר מ. פורת",
    "meetings": [
     {
      "day": 2,
@@ -30,7 +30,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר מ. ברש",
      "meetings": [
       {
        "day": 4,
@@ -45,7 +45,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 3,
@@ -60,7 +60,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. גורביץ",
      "meetings": [
       {
        "day": 3,
@@ -75,7 +75,7 @@
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר מ. ברש",
      "meetings": [
       {
        "day": 3,
@@ -109,7 +109,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר א. לרמן",
    "meetings": [
     {
      "day": 2,
@@ -132,7 +132,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 3,
@@ -147,7 +147,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 2,
@@ -162,7 +162,7 @@
     {
      "n": 23,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. חסנוב",
      "meetings": [
       {
        "day": 3,
@@ -194,13 +194,28 @@
     {
      "dept": "הנדסת חומרים",
      "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסה כימית",
+     "degree": "תואר ראשון",
+     "track": "משולב לתואר כפול",
+     "major": "כימיה וננוטכנולוגיה, הנדסה כימית"
+    },
+    {
+     "dept": "הנדסה כימית",
+     "degree": "תואר ראשון",
+     "year": 1
+    },
+    {
+     "dept": "הנדסה כימית",
+     "degree": "תואר ראשון"
     }
    ]
   },
   {
    "n": 3,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. איידלשטין",
    "meetings": [
     {
      "day": 2,
@@ -223,7 +238,7 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. חסנוב",
      "meetings": [
       {
        "day": 4,
@@ -238,7 +253,7 @@
     {
      "n": 32,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ט. ישוק",
      "meetings": [
       {
        "day": 2,
@@ -253,7 +268,7 @@
     {
      "n": 33,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר מ. ברש",
      "meetings": [
       {
        "day": 3,

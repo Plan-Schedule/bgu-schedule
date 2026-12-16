@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. איידלשטין",
    "meetings": [
     {
      "day": 2,
@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ו. ניקולאייבסקי",
      "meetings": [
       {
        "day": 1,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ו. ניקולאייבסקי",
      "meetings": [
       {
        "day": 2,
@@ -52,7 +52,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. קרבץ",
      "meetings": [
       {
        "day": 4,
@@ -74,7 +74,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר נ. איידלשטין",
    "meetings": [
     {
      "day": 1,
@@ -89,7 +89,7 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ו. ניקולאייבסקי",
      "meetings": [
       {
        "day": 4,
@@ -104,7 +104,7 @@
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' א. קרבץ",
      "meetings": [
       {
        "day": 3,

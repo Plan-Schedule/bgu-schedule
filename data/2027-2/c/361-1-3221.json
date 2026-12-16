@@ -67,14 +67,32 @@
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ש. כריסי",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "13:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ש. כריסי",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "14:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

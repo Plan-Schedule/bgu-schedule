@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר א. גורן",
    "meetings": [
     {
      "day": 2,
@@ -30,15 +30,15 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר א. פיקובסקי",
      "meetings": [
       {
        "day": 3,
-       "start": "09:00",
-       "end": "11:00",
+       "start": "14:00",
+       "end": "16:00",
        "place": "",
-       "mode": "בכיתה החל משבוע 1 כל שבוע",
-       "hybrid": false
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
       }
      ]
     }
