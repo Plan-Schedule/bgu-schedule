@@ -59,8 +59,8 @@
        "start": "15:00",
        "end": "16:00",
        "place": "",
-       "mode": "מקוון",
-       "hybrid": true
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
       }
      ]
     },

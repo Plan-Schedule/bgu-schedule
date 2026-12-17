@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "מר ע. זוין",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "17:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": []
   }
  ]

@@ -8,7 +8,16 @@
    "n": 1,
    "type": "מעבדה",
    "lecturer": "ד\"ר ד. קלימוב",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]

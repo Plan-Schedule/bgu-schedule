@@ -1,0 +1,63 @@
+{
+ "id": "362-1-1163",
+ "name": "מבוא להנדסת מכונות",
+ "credits": 1.5,
+ "hours": 3,
+ "groups": [
+  {
+   "n": 1,
+   "type": "מעבדה",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "מעבדה",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "מעבדה",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "מעבדה",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 1
+    }
+   ]
+  }
+ ]
+}

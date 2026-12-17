@@ -8,7 +8,16 @@
    "n": 1,
    "type": "סמינר",
    "lecturer": "פרופ' ב. שפירא",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -27,7 +36,16 @@
    "n": 2,
    "type": "סמינר",
    "lecturer": "פרופ' ב. שפירא",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -44,7 +62,16 @@
    "n": 3,
    "type": "סמינר",
    "lecturer": "פרופ' נ. ברדה",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -63,7 +90,16 @@
    "n": 4,
    "type": "סמינר",
    "lecturer": "ד\"ר ד. קגן",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -82,7 +118,16 @@
    "n": 5,
    "type": "סמינר",
    "lecturer": "פרופ' מ. מימון טייב",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "מקוון",
+     "hybrid": true
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -101,7 +146,16 @@
    "n": 6,
    "type": "סמינר",
    "lecturer": "פרופ' ש. רוקח",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "מקוון",
+     "hybrid": true
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -120,7 +174,16 @@
    "n": 7,
    "type": "סמינר",
    "lecturer": "פרופ' נ. דגן",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {

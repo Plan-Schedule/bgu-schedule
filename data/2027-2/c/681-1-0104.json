@@ -22,8 +22,17 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. דביר",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }

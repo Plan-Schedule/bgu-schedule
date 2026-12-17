@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' מ. מימון טייב",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 4,
+     "start": "17:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "מקוון",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,

@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' ר. מושקוביץ'",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -22,7 +31,16 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "ד\"ר א. סולם",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -36,7 +54,16 @@
    "n": 3,
    "type": "שעור",
    "lecturer": "ד\"ר א. סגל",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -50,7 +77,16 @@
    "n": 4,
    "type": "שעור",
    "lecturer": "ד\"ר י. מוסקוביץ'",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
@@ -64,7 +100,16 @@
    "n": 5,
    "type": "שעור",
    "lecturer": "פרופ' נ. גלבוע",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [],
    "pop": [
     {
