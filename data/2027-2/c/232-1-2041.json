@@ -8,7 +8,24 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "ד\"ר ס. בן דניאל",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "14:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 3,
+     "start": "16:00",
+     "end": "18:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [
     {
      "n": 11,
@@ -34,7 +51,24 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "פרופ' ע. ביימל",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "12:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [
     {
      "n": 21,

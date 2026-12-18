@@ -8,7 +8,24 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "ד\"ר ס. בן דניאל",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 2,
+     "start": "18:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [
     {
      "n": 11,
@@ -46,7 +63,24 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "ד\"ר ס. בן דניאל",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 3,
+     "start": "10:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [
     {
      "n": 21,
@@ -72,7 +106,24 @@
    "n": 3,
    "type": "שעור",
    "lecturer": "פרופ' ד. דורון",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "14:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 3,
+     "start": "14:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": [
     {
      "n": 31,

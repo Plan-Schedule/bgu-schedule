@@ -1,0 +1,43 @@
+{
+ "id": "374-1-2311",
+ "name": "כלכלה למהנדסי בניין",
+ "credits": 2.5,
+ "hours": 3,
+ "groups": [
+  {
+   "n": 1,
+   "type": "שעור",
+   "lecturer": "ד\"ר א. ישראל",
+   "meetings": [],
+   "subs": [
+    {
+     "n": 11,
+     "type": "תרגיל",
+     "lecturer": "גב' ש. דגמי",
+     "meetings": []
+    },
+    {
+     "n": 12,
+     "type": "תרגיל",
+     "lecturer": "גב' ש. דגמי",
+     "meetings": []
+    },
+    {
+     "n": 13,
+     "type": "תרגיל",
+     "lecturer": "גב' ש. דגמי",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "מקוון",
+       "hybrid": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
