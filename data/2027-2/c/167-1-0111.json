@@ -7,8 +7,17 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "פרופ' פ. קבלו",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "08:00",
+     "end": "10:00",
+     "place": "שרה תדמור [18] חדר 004",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]

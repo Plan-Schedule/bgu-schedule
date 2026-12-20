@@ -1,0 +1,15 @@
+{
+ "id": "220-1-0023",
+ "name": "מבוא למדעי הסביבה",
+ "credits": 4,
+ "hours": 3,
+ "groups": [
+  {
+   "n": 1,
+   "type": "שעור",
+   "lecturer": null,
+   "meetings": [],
+   "subs": []
+  }
+ ]
+}
