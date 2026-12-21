@@ -8,7 +8,16 @@
    "n": 1,
    "type": "סדנה",
    "lecturer": "פרופ' מ. קיסינגר",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 4,
+     "start": "14:00",
+     "end": "18:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]

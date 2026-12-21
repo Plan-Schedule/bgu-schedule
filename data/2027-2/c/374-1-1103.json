@@ -25,7 +25,7 @@
      "lecturer": "מר ע. שורץ",
      "meetings": [
       {
-       "day": 1,
+       "day": 4,
        "start": "12:00",
        "end": "13:00",
        "place": "",
@@ -40,7 +40,7 @@
      "lecturer": "מר ע. שורץ",
      "meetings": [
       {
-       "day": 1,
+       "day": 4,
        "start": "13:00",
        "end": "14:00",
        "place": "",
@@ -55,9 +55,9 @@
      "lecturer": "מר ע. שורץ",
      "meetings": [
       {
-       "day": 3,
-       "start": "12:00",
-       "end": "13:00",
+       "day": 4,
+       "start": "14:00",
+       "end": "15:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false

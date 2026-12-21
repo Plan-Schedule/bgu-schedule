@@ -40,9 +40,9 @@
      "lecturer": "גב' א. רוסוניק",
      "meetings": [
       {
-       "day": 1,
-       "start": "12:00",
-       "end": "14:00",
+       "day": 4,
+       "start": "10:00",
+       "end": "12:00",
        "place": "",
        "mode": "בכיתה החל משבוע 1 כל שבוע",
        "hybrid": false

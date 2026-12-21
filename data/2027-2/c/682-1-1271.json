@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור (אנגלית)",
    "lecturer": "גב' מ. מגיד",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [],
    "pop": [
     {

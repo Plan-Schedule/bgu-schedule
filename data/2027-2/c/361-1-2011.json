@@ -59,8 +59,8 @@
        "start": "18:00",
        "end": "19:00",
        "place": "",
-       "mode": "היברידי החל משבוע 1 כל שבוע",
-       "hybrid": true
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
       }
      ]
     },
@@ -74,34 +74,70 @@
        "start": "19:00",
        "end": "20:00",
        "place": "",
-       "mode": "היברידי החל משבוע 1 כל שבוע",
-       "hybrid": true
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
       }
      ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ב. עמיהוד",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "17:00",
+       "end": "18:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 16,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ב. עמיהוד",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "18:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 17,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ב. עמיהוד",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "17:00",
+       "end": "18:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 18,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ב. עמיהוד",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "18:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

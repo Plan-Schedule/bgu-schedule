@@ -8,7 +8,16 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "מר ג. שלוש",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "15:00",
+     "end": "19:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 4 אחת לשבועיים",
+     "hybrid": true
+    }
+   ],
    "subs": []
   }
  ]
