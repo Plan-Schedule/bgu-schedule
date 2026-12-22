@@ -8,25 +8,46 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' א. שדות",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "09:00",
+     "end": "12:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. כץ",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "08:00",
+       "end": "09:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
-    },
-    {
-     "n": 13,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. כץ",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -34,6 +55,24 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 1
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "משולב לתואר כפול",
+     "major": "הנדסת חשמל ומחשבים והנדסת מכונות"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 1,
+     "track": "משולב לתואר כפול",
+     "major": "חומרים ומכונות"
     }
    ]
   },
@@ -41,19 +80,61 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "פרופ' א. שדות",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 5,
+     "start": "13:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. כץ",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. כץ",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "09:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "type": "תרגיל",
+     "lecturer": "מר ש. רוזן זוהרי",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -61,6 +142,10 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 1
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
     }
    ]
   }

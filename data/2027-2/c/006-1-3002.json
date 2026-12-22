@@ -2,13 +2,22 @@
  "id": "006-1-3002",
  "name": "The organism and its environment",
  "credits": 3,
- "hours": 4,
+ "hours": 3,
  "groups": [
   {
    "n": 1,
-   "type": "שעור ומעבדה (אנגלית)",
+   "type": "שעור (אנגלית)",
    "lecturer": "ד\"ר ס. בושבטי",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "13:00",
+     "end": "16:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]

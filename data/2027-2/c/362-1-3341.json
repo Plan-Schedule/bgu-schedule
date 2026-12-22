@@ -8,19 +8,46 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "ד\"ר נ. פרצ'יקוב",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "14:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -28,6 +55,24 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 3
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 4,
+     "track": "משולב לתואר כפול",
+     "major": "חומרים ומכונות"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 3,
+     "track": "משולב לתואר כפול",
+     "major": "מכונות ופיסיקה"
     }
    ]
   },
@@ -35,19 +80,46 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "ד\"ר נ. פרצ'יקוב",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 4,
+     "start": "14:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -55,6 +127,10 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 3
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
     }
    ]
   }

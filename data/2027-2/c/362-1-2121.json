@@ -7,44 +7,115 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "פרופ' ב. בר-און",
+   "meetings": [
+    {
+     "day": 4,
+     "start": "10:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 1,
+     "start": "11:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": "פרופ' ב. בר-און",
-     "meetings": []
+     "lecturer": "מר ע. שחר",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ע. שחר",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. לומניץ",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "09:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. לומניץ",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. וולף",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "13:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 16,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. וולף",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

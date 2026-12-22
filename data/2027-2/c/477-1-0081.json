@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": "פרופ' י. סקלר",
+   "lecturer": "פרופ' ג. וטין",
    "meetings": [
     {
      "day": 1,
@@ -38,7 +38,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר ל. סמואל",
      "meetings": [
       {
        "day": 3,
@@ -53,7 +53,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' נ. אלסייד",
      "meetings": [
       {
        "day": 3,
@@ -68,7 +68,7 @@
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "מר נ. יצחקי",
      "meetings": [
       {
        "day": 3,
@@ -83,7 +83,7 @@
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ד. בר נתן",
      "meetings": [
       {
        "day": 4,
@@ -98,7 +98,7 @@
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' י. שטוף",
      "meetings": [
       {
        "day": 4,
@@ -113,7 +113,7 @@
     {
      "n": 16,
      "type": "תרגיל",
-     "lecturer": null,
+     "lecturer": "גב' ת. גייסטרין",
      "meetings": [
       {
        "day": 4,
@@ -128,25 +128,25 @@
     {
      "n": 21,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "מר ל. סמואל",
      "meetings": []
     },
     {
      "n": 22,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "גב' נ. אלסייד",
      "meetings": []
     },
     {
      "n": 23,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "מר נ. יצחקי",
      "meetings": []
     },
     {
      "n": 24,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "גב' ד. בר נתן",
      "meetings": []
     }
    ]

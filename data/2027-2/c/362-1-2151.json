@@ -7,44 +7,107 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
-   "meetings": [],
+   "lecturer": "ד\"ר י. ברונשטיין",
+   "meetings": [
+    {
+     "day": 1,
+     "start": "16:00",
+     "end": "18:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "17:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ר. לייקין",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "08:00",
+       "end": "11:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 13,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "11:00",
+       "end": "14:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 3,
+       "start": "08:00",
+       "end": "11:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 15,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב ' א. גירליצקי",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "17:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 16,
      "type": "מעבדה",
-     "lecturer": "ד\"ר י. ברונשטיין",
-     "meetings": []
+     "lecturer": "גב' ח. פרידמן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "11:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [
@@ -52,6 +115,10 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 2
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
     }
    ]
   },
@@ -59,43 +126,106 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "ד\"ר י. ברונשטיין",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "16:00",
+     "end": "18:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ח. פרידמן",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "08:00",
+       "end": "11:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 22,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "13:00",
+       "end": "16:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 23,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "14:00",
+       "end": "17:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 24,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב ' א. גירליצקי",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "16:00",
+       "end": "19:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 25,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ר. לייקין",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "11:00",
+       "end": "14:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 26,
      "type": "מעבדה",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 5,
+       "start": "14:00",
+       "end": "17:00",
+       "place": "שמואל סורף [55] חדר 17",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [
@@ -103,6 +233,31 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 2
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 3,
+     "track": "משולב לתואר כפול",
+     "major": "הנדסת חשמל ומחשבים והנדסת מכונות"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 2,
+     "track": "משולב לתואר כפול",
+     "major": "חומרים ומכונות"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 2,
+     "track": "משולב לתואר כפול",
+     "major": "מכונות ופיסיקה"
     }
    ]
   }

@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "מעבדה",
-   "lecturer": null,
+   "lecturer": "מר ר. הירש",
    "meetings": [
     {
      "day": 1,
@@ -90,7 +90,7 @@
   {
    "n": 2,
    "type": "מעבדה",
-   "lecturer": null,
+   "lecturer": "מר ר. הירש",
    "meetings": [
     {
      "day": 1,
@@ -113,7 +113,7 @@
   {
    "n": 3,
    "type": "מעבדה",
-   "lecturer": null,
+   "lecturer": "מר ר. הירש",
    "meetings": [
     {
      "day": 4,
@@ -136,7 +136,7 @@
   {
    "n": 4,
    "type": "מעבדה",
-   "lecturer": null,
+   "lecturer": "מר י. טולדנו",
    "meetings": [
     {
      "day": 4,
@@ -158,6 +158,29 @@
   },
   {
    "n": 5,
+   "type": "מעבדה",
+   "lecturer": "מר י. טולדנו",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "09:00",
+     "end": "13:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "הנדסת חשמל ומחשבים",
+     "degree": "תואר ראשון",
+     "year": 4
+    }
+   ]
+  },
+  {
+   "n": 6,
    "type": "מעבדה",
    "lecturer": null,
    "meetings": [

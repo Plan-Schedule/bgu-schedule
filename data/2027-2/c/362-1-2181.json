@@ -8,37 +8,91 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' א. יעקובוביץ'",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "14:00",
+     "end": "17:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר מ. מאיר",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. שולצמן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ד. סהר",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ד. סהר",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר נ. שולצמן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

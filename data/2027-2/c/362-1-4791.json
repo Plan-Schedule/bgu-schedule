@@ -8,19 +8,46 @@
    "n": 1,
    "type": "שעור",
    "lecturer": "פרופ' א. שושני",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 1,
+     "start": "11:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ג. דריימן",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "13:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ג. דריימן",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -28,6 +55,17 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 3
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 3,
+     "track": "משולב לתואר כפול",
+     "major": "חומרים ומכונות"
     }
    ]
   },
@@ -35,19 +73,46 @@
    "n": 2,
    "type": "שעור",
    "lecturer": "פרופ' א. שושני",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 3,
+     "start": "11:00",
+     "end": "14:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ע. אשל",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "10:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ע. אשל",
+     "meetings": [
+      {
+       "day": 1,
+       "start": "11:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ],
    "pop": [
@@ -55,6 +120,17 @@
      "dept": "הנדסת מכונות",
      "degree": "תואר ראשון",
      "year": 3
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "לא לתואר"
+    },
+    {
+     "dept": "הנדסת מכונות",
+     "degree": "תואר ראשון",
+     "year": 4,
+     "track": "משולב לתואר כפול",
+     "major": "הנדסת חשמל ומחשבים והנדסת מכונות"
     }
    ]
   }
