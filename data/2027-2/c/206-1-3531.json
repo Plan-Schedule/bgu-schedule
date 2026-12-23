@@ -10,9 +10,9 @@
    "lecturer": "פרופ' ל. גורן",
    "meetings": [
     {
-     "day": 1,
-     "start": "12:00",
-     "end": "14:00",
+     "day": 4,
+     "start": "13:00",
+     "end": "15:00",
      "place": "",
      "mode": "בכיתה החל משבוע 1 כל שבוע",
      "hybrid": false

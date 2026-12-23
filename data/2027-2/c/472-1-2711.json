@@ -358,6 +358,58 @@
      "year": 2
     }
    ]
+  },
+  {
+   "n": 5,
+   "type": "התנסות",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "מדעי האחיות (סיעוד)",
+     "degree": "תואר ראשון"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "type": "התנסות",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "מדעי האחיות (סיעוד)",
+     "degree": "תואר ראשון"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "type": "התנסות",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "מדעי האחיות (סיעוד)",
+     "degree": "תואר ראשון"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "type": "התנסות",
+   "lecturer": null,
+   "meetings": [],
+   "subs": [],
+   "pop": [
+    {
+     "dept": "מדעי האחיות (סיעוד)",
+     "degree": "תואר ראשון"
+    }
+   ]
   }
  ]
 }

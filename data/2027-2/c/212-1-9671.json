@@ -7,20 +7,55 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": "מר מ. המחלקה",
-   "meetings": [],
+   "lecturer": "ד\"ר א. גורן",
+   "meetings": [
+    {
+     "day": 2,
+     "start": "08:00",
+     "end": "10:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    },
+    {
+     "day": 4,
+     "start": "08:00",
+     "end": "10:00",
+     "place": "",
+     "mode": "היברידי החל משבוע 1 כל שבוע",
+     "hybrid": true
+    }
+   ],
    "subs": [
     {
      "n": 11,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "10:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 2,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "ד\"ר א. שקופ שמאמא",
    "meetings": [
     {
      "day": 1,
@@ -31,7 +31,16 @@
      "n": 11,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "12:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 12,
@@ -43,13 +52,16 @@
      "n": 13,
      "type": "תרגיל",
      "lecturer": null,
-     "meetings": []
-    },
-    {
-     "n": 14,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 1,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "היברידי החל משבוע 1 כל שבוע",
+       "hybrid": true
+      }
+     ]
     }
    ]
   }

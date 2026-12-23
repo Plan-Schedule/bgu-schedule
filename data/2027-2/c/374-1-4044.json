@@ -8,7 +8,24 @@
    "n": 1,
    "type": "פרויקט",
    "lecturer": "ד\"ר א. שמרלינג",
-   "meetings": [],
+   "meetings": [
+    {
+     "day": 2,
+     "start": "16:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    },
+    {
+     "day": 3,
+     "start": "16:00",
+     "end": "20:00",
+     "place": "",
+     "mode": "בכיתה החל משבוע 1 כל שבוע",
+     "hybrid": false
+    }
+   ],
    "subs": []
   }
  ]
