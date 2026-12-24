@@ -22,12 +22,12 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": "פרופ' ד. אורנאי",
+     "lecturer": "גב' ה. פאר",
      "meetings": [
       {
-       "day": 3,
-       "start": "12:00",
-       "end": "13:00",
+       "day": 4,
+       "start": "11:00",
+       "end": "12:00",
        "place": "",
        "mode": "היברידי החל משבוע 1 כל שבוע",
        "hybrid": true
@@ -37,8 +37,17 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ה. פאר",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "12:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }
