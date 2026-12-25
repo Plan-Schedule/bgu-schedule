@@ -22,32 +22,77 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. ירון",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. ירון",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "10:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. ירון",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "12:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. ירון",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "10:00",
+       "end": "11:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. ירון",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "11:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }
