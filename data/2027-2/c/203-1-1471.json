@@ -7,7 +7,7 @@
   {
    "n": 1,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "פרופ' מ. גדלין",
    "meetings": [
     {
      "day": 4,
@@ -135,7 +135,7 @@
   {
    "n": 2,
    "type": "שעור",
-   "lecturer": null,
+   "lecturer": "פרופ' א. גרוספלד",
    "meetings": [
     {
      "day": 4,
