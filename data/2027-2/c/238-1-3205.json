@@ -22,26 +22,62 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' א. כהן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "11:00",
+       "end": "12:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' א. כהן",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "18:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "מקוון",
+       "hybrid": true
+      }
+     ]
     },
     {
      "n": 13,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ג. חדד",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "15:00",
+       "end": "16:00",
+       "place": "בנין הנדסת מערכות מידע [96] חדר 003",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "מעבדה",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר ג. חדד",
+     "meetings": [
+      {
+       "day": 2,
+       "start": "16:00",
+       "end": "17:00",
+       "place": "בנין הנדסת מערכות מידע [96] חדר 003",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }

@@ -22,32 +22,77 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ר. מעלם",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "12:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ר. מעלם",
+     "meetings": [
+      {
+       "day": 5,
+       "start": "13:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 13,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ב. גזית",
+     "meetings": [
+      {
+       "day": 4,
+       "start": "13:00",
+       "end": "14:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ב. גזית",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "14:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 15,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "גב' ב. גזית",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ]
   }

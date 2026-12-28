@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "תרגיל",
-     "lecturer": "גב' ק. אור זך",
+     "lecturer": "מר מ. ברדע",
      "meetings": [
       {
        "day": 1,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "תרגיל",
-     "lecturer": "גב' ק. אור זך",
+     "lecturer": "מר מ. ברדע",
      "meetings": [
       {
        "day": 1,
@@ -53,19 +53,31 @@
      "n": 13,
      "type": "תרגיל",
      "lecturer": "גב' ט. אליהו",
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "14:00",
+       "end": "16:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 14,
      "type": "תרגיל",
      "lecturer": "גב' ט. אליהו",
-     "meetings": []
-    },
-    {
-     "n": 15,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "meetings": [
+      {
+       "day": 4,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [
@@ -126,32 +138,62 @@
     {
      "n": 21,
      "type": "תרגיל",
-     "lecturer": "מר א. נק ברימן",
-     "meetings": []
+     "lecturer": "גב' ק. אור זך",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "15:00",
+       "end": "17:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 22,
      "type": "תרגיל",
-     "lecturer": "מר א. נק ברימן",
-     "meetings": []
+     "lecturer": "גב' ק. אור זך",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "17:00",
+       "end": "19:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 23,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. נק ברימן",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "11:00",
+       "end": "13:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     },
     {
      "n": 24,
      "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
-    },
-    {
-     "n": 25,
-     "type": "תרגיל",
-     "lecturer": null,
-     "meetings": []
+     "lecturer": "מר א. נק ברימן",
+     "meetings": [
+      {
+       "day": 3,
+       "start": "13:00",
+       "end": "15:00",
+       "place": "",
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
+      }
+     ]
     }
    ],
    "pop": [
