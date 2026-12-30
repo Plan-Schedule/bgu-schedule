@@ -182,15 +182,15 @@
     {
      "n": 31,
      "type": "תרגיל",
-     "lecturer": "גב' י. שרמקוב",
+     "lecturer": "מר א. רודה",
      "meetings": [
       {
        "day": 6,
        "start": "10:00",
        "end": "12:00",
        "place": "",
-       "mode": "מקוון",
-       "hybrid": true
+       "mode": "בכיתה החל משבוע 1 כל שבוע",
+       "hybrid": false
       }
      ]
     }
