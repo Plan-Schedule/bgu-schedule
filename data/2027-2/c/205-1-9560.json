@@ -22,7 +22,7 @@
     {
      "n": 11,
      "type": "מעבדה",
-     "lecturer": "גב' ז. לבני",
+     "lecturer": "גב' ל. זילבר",
      "meetings": [
       {
        "day": 2,
@@ -37,7 +37,7 @@
     {
      "n": 12,
      "type": "מעבדה",
-     "lecturer": "גב' ז. לבני",
+     "lecturer": "גב' ל. זילבר",
      "meetings": [
       {
        "day": 2,
@@ -52,7 +52,7 @@
     {
      "n": 13,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "גב' ל. זילבר",
      "meetings": [
       {
        "day": 5,
@@ -67,7 +67,7 @@
     {
      "n": 14,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "מר ש. סנדמן",
      "meetings": [
       {
        "day": 5,
@@ -82,7 +82,7 @@
     {
      "n": 15,
      "type": "מעבדה",
-     "lecturer": null,
+     "lecturer": "מר ש. סנדמן",
      "meetings": [
       {
        "day": 4,
